@@ -1,0 +1,101 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter,Segoe UI,sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:#e6edf3;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#8b5cf6;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#8b5cf6;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:58px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#9ca3af;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:14px 30px;
+    border-radius:10px;
+    background:#8b5cf6;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#6d28d9;
+}
+
+.card{
+    background:#161b22;
+    border:1px solid #30363d;
+    border-radius:16px;
+    padding:35px;
+    margin:50px auto;
+}
+
+.card h1{
+    margin-bottom:20px;
+    color:#8b5cf6;
+}
+
+.card h2{
+    margin-top:30px;
+    margin-bottom:10px;
+}
+
+.card p,
+.card li{
+    color:#c9d1d9;
+}
+
+footer{
+    padding:40px;
+    text-align:center;
+    color:#8b949e;
+}
